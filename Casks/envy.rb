@@ -1,6 +1,6 @@
 cask "envy" do
-  version "1.3.0"
-  sha256 "1997a358f9be86fe53f38a6b595aae1e9ea3d92c53080366c5def3103f0f8e30"
+  version "1.3.1"
+  sha256 "600b12517509369e68306eb78af2f592aedecafccc2fadc24736c679e48da7d5"
 
   url "https://github.com/joeystdio/envy/releases/download/v#{version}/Envy.dmg"
   name "Envy"
